@@ -1,0 +1,53 @@
+{
+  "product": "Google Search Console by Rookzo",
+  "scope": "Public discovery vocabulary; descriptive phrases, not search ranking guarantees. Data is limited to authorized shared Google Search Console properties and subscription. No affiliation with Google.",
+  "manifest_keywords": [
+    "Google Search Console",
+    "GSC",
+    "Search Console",
+    "SEO",
+    "search analytics",
+    "organic search",
+    "search performance",
+    "keyword research",
+    "search queries",
+    "click-through rate",
+    "landing pages",
+    "URL inspection",
+    "index coverage",
+    "sitemaps",
+    "cannibalization",
+    "content decay",
+    "organic traffic",
+    "technical SEO",
+    "search traffic analysis"
+  ],
+  "primary_search_terms": [
+    "Google Search Console",
+    "GSC",
+    "Search Console",
+    "Google Search Console by Rookzo",
+    "Google Search Console for Claude"
+  ],
+  "related_workflows": [
+    "Google Search Console report",
+    "GSC keyword analysis",
+    "Search Console queries",
+    "organic search performance",
+    "Google search traffic drop",
+    "SEO CTR analysis",
+    "GSC landing pages",
+    "Search Console country and device report",
+    "URL inspection",
+    "sitemap review",
+    "Google Search Console clicks and impressions",
+    "GSC content decay",
+    "striking distance keywords",
+    "GSC cannibalization"
+  ],
+  "user_search_examples": [
+    "Review my Google Search Console clicks, impressions, CTR and position for the last 28 days.",
+    "Identify pages and keywords contributing to organic traffic losses.",
+    "Inspect a URL and review submitted sitemaps for a shared property."
+  ]
+}
