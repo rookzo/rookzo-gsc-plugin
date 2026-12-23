@@ -1,0 +1,39 @@
+{
+  "name": "google-search-console-by-rookzo",
+  "displayName": "Google Search Console by Rookzo",
+  "version": "1.0.0",
+  "description": "Google Search Console (GSC) reporting, URL inspection, sitemap checks and practical SEO diagnostics. Analyze clicks, impressions, CTR, search queries, landing pages, traffic losses and content opportunities for the websites you explicitly share in Rookzo. Twelve guided read-only workflows. A Rookzo Search Console subscription is required.",
+  "author": {
+    "name": "Rookzo (Lulu Digital)",
+    "email": "info@rookzo.com",
+    "url": "https://rookzo.com"
+  },
+  "homepage": "https://rookzo.com/connect",
+  "documentationUrl": "https://rookzo.com/connect",
+  "supportUrl": "https://rookzo.com/connect",
+  "privacyPolicyUrl": "https://rookzo.com/privacy",
+  "termsOfServiceUrl": "https://rookzo.com/terms",
+  "icon": "./assets/rookzo.png",
+  "keywords": [
+    "Google Search Console",
+    "GSC",
+    "Search Console",
+    "SEO",
+    "search analytics",
+    "organic search",
+    "search performance",
+    "keyword research",
+    "search queries",
+    "click-through rate",
+    "landing pages",
+    "URL inspection",
+    "index coverage",
+    "sitemaps",
+    "cannibalization",
+    "content decay",
+    "organic traffic",
+    "technical SEO",
+    "search traffic analysis"
+  ],
+  "repository": "https://github.com/MetricRook/rookzo-gsc-plugin"
+}
